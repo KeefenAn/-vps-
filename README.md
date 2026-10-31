@@ -13,6 +13,7 @@
 | [Step 1：基础搭建](step1基础搭建.md) | 新建云服务器实例、安装 3x-ui 面板、添加 VPN 节点 |
 | [Step 2：故障排查](step2故障排查.md) | 解决节点延迟 -1 的问题，打通内外端口 |
 | [Step 3：服务器维护](step3服务器维护.md) | 清理日志与缓存，防止小硬盘被写满 |
+| [Step 4：sing-box 搭建 Hysteria2 节点](step4sing-box搭建Hysteria2节点.md) | NAT 小鸡上用 sing-box 建 Hysteria2 节点，绕过 TCP 阻断 |
 
 ## 本教程的环境
 
@@ -21,4 +22,4 @@
 - **管理面板**：3x-ui v2.9.4
 - **客户端示例**：v2rayN
 
-建议按 Step 1 → Step 3 的顺序阅读操作。
+建议按 Step 1 → Step 3 的顺序阅读操作；Step 4 是 TCP 受阻时的补充方案，按需阅读。
